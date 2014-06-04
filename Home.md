@@ -1,4 +1,4 @@
-# Jackson datatypes: Guava
+# Jackson datatype: Guava
 
 ## License
 
@@ -6,10 +6,10 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ## Documentation
 
-* 2.4: [[JavaDoc | http://FasterXML.github.com/jackson-datatype-guava/javadoc/2.4.0/]]
-* 2.2: [[JavaDoc | http://FasterXML.github.com/jackson-datatype-guava/javadoc/2.2.0/]]
-* 2.1: [[JavaDoc | http://FasterXML.github.com/jackson-datatype-guava/javadoc/2.1.0/]]
-* 2.0: [[JavaDoc | http://FasterXML.github.com/jackson-datatype-guava/javadoc/2.0.2/]]
+* [[2.4 | http://FasterXML.github.com/jackson-datatype-guava/javadoc/2.4.0/]]
+* [[2.2 | http://FasterXML.github.com/jackson-datatype-guava/javadoc/2.2.0/]]
+* [[2.1 | http://FasterXML.github.com/jackson-datatype-guava/javadoc/2.1.0/]]
+* [[2.0 | http://FasterXML.github.com/jackson-datatype-guava/javadoc/2.0.2/]]
 
 ## Artifacts
 
