@@ -6,6 +6,7 @@ Project is licensed under Apache License 2.0 (http://www.apache.org/licenses/LIC
 
 ## Documentation
 
+* [[2.7 | http://FasterXML.github.com/jackson-datatype-guava/javadoc/2.7/]]
 * [[2.6 | http://FasterXML.github.com/jackson-datatype-guava/javadoc/2.6/]]
 * [[2.5 | http://FasterXML.github.com/jackson-datatype-guava/javadoc/2.5/]]
 * [[2.4 | http://FasterXML.github.com/jackson-datatype-guava/javadoc/2.4/]]
@@ -24,10 +25,7 @@ New releases are done using [[Sonatype Maven repository | http://oss.sonatype.or
 
 Here are quick links to the central Maven repository for manual downloading:
 
-* [[2.6.2 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-guava/2.6.2/jackson-datatype-guava-2.6.2.jar]] (15-Sep-2015)
+* [[2.7.0 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-guava/2.7.0/jackson-datatype-guava-2.7.0.jar]] (10-Jan-2016)
+* [[2.6.4 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-guava/2.6.4/jackson-datatype-guava-2.6.4.jar]] (07-Dec-2015)
 * [[2.5.4 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-guava/2.5.4/jackson-datatype-guava-2.5.4.jar]] (10-Jun-2015)
 * [[2.4.6 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-guava/2.4.6/jackson-datatype-guava-2.4.6.jar]] (24-Apr-2015)
-* [[2.3.5 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-guava/2.3.5/jackson-datatype-guava-2.3.5.jar]] (15-Jan-2015)
-* [[2.2.4 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-guava/2.2.4/jackson-datatype-guava-2.2.4.jar]] (15-Jun-2014)
-* [[2.1.5 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-guava/2.1.5/jackson-datatype-guava-2.1.5.jar]] (03-May-2013)
-* [[2.0.6 jar | http://repo1.maven.org/maven2/com/fasterxml/jackson/datatype/jackson-datatype-guava/2.0.6/jackson-datatype-guava-2.0.6.jar]]
